@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:18:33+01:00",
+  "generatedAt": "2026-11-30T10:19:57+01:00",
   "sourceUrl": "https://amazingoriental.com/aanbiedingen/",
   "store": {
     "name": "Amazing Oriental Almere",
@@ -8,10 +8,10 @@
     "url": "https://amazingoriental.com/Location/winkels-almere/",
     "hoursSourceUrl": "https://amazingoriental.com/Location/winkels-almere/",
     "timezone": "Europe/Amsterdam",
-    "opensAt": "10:00",
-    "closesAt": "18:00",
+    "opensAt": "09:00",
+    "closesAt": "19:00",
     "closedToday": false,
-    "hoursNote": "今日 10:00–18:00（欧洲/阿姆斯特丹）。按星期：周一至周三 09:00–19:00；周四 09:00–21:00；周五至周六 09:00–19:00；周日 10:00–18:00。来源：官方店页。",
+    "hoursNote": "今日 09:00–19:00（欧洲/阿姆斯特丹）。按星期：周一至周三 09:00–19:00；周四 09:00–21:00；周五至周六 09:00–19:00；周日 10:00–18:00。来源：官方店页。",
     "weeklyHours": [
       {
         "weekday": "Monday",
@@ -71,76 +71,6 @@
       }
     ],
     "upcomingHours": [
-      {
-        "date": "2026-11-23",
-        "weekday": "Monday",
-        "weekdayNl": "maandag",
-        "weekdayZh": "星期一",
-        "opensAt": "09:00",
-        "closesAt": "19:00",
-        "closed": false,
-        "label": "09:00 - 19:00"
-      },
-      {
-        "date": "2026-11-24",
-        "weekday": "Tuesday",
-        "weekdayNl": "dinsdag",
-        "weekdayZh": "星期二",
-        "opensAt": "09:00",
-        "closesAt": "19:00",
-        "closed": false,
-        "label": "09:00 - 19:00"
-      },
-      {
-        "date": "2026-11-25",
-        "weekday": "Wednesday",
-        "weekdayNl": "woensdag",
-        "weekdayZh": "星期三",
-        "opensAt": "09:00",
-        "closesAt": "19:00",
-        "closed": false,
-        "label": "09:00 - 19:00"
-      },
-      {
-        "date": "2026-11-26",
-        "weekday": "Thursday",
-        "weekdayNl": "donderdag",
-        "weekdayZh": "星期四",
-        "opensAt": "09:00",
-        "closesAt": "21:00",
-        "closed": false,
-        "label": "09:00 - 21:00"
-      },
-      {
-        "date": "2026-11-27",
-        "weekday": "Friday",
-        "weekdayNl": "vrijdag",
-        "weekdayZh": "星期五",
-        "opensAt": "09:00",
-        "closesAt": "19:00",
-        "closed": false,
-        "label": "09:00 - 19:00"
-      },
-      {
-        "date": "2026-11-28",
-        "weekday": "Saturday",
-        "weekdayNl": "zaterdag",
-        "weekdayZh": "星期六",
-        "opensAt": "09:00",
-        "closesAt": "19:00",
-        "closed": false,
-        "label": "09:00 - 19:00"
-      },
-      {
-        "date": "2026-11-29",
-        "weekday": "Sunday",
-        "weekdayNl": "zondag",
-        "weekdayZh": "星期日",
-        "opensAt": "10:00",
-        "closesAt": "18:00",
-        "closed": false,
-        "label": "10:00 - 18:00"
-      },
       {
         "date": "2026-11-30",
         "weekday": "Monday",
@@ -203,6 +133,76 @@
       },
       {
         "date": "2026-12-06",
+        "weekday": "Sunday",
+        "weekdayNl": "zondag",
+        "weekdayZh": "星期日",
+        "opensAt": "10:00",
+        "closesAt": "18:00",
+        "closed": false,
+        "label": "10:00 - 18:00"
+      },
+      {
+        "date": "2026-12-07",
+        "weekday": "Monday",
+        "weekdayNl": "maandag",
+        "weekdayZh": "星期一",
+        "opensAt": "09:00",
+        "closesAt": "19:00",
+        "closed": false,
+        "label": "09:00 - 19:00"
+      },
+      {
+        "date": "2026-12-08",
+        "weekday": "Tuesday",
+        "weekdayNl": "dinsdag",
+        "weekdayZh": "星期二",
+        "opensAt": "09:00",
+        "closesAt": "19:00",
+        "closed": false,
+        "label": "09:00 - 19:00"
+      },
+      {
+        "date": "2026-12-09",
+        "weekday": "Wednesday",
+        "weekdayNl": "woensdag",
+        "weekdayZh": "星期三",
+        "opensAt": "09:00",
+        "closesAt": "19:00",
+        "closed": false,
+        "label": "09:00 - 19:00"
+      },
+      {
+        "date": "2026-12-10",
+        "weekday": "Thursday",
+        "weekdayNl": "donderdag",
+        "weekdayZh": "星期四",
+        "opensAt": "09:00",
+        "closesAt": "21:00",
+        "closed": false,
+        "label": "09:00 - 21:00"
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "Friday",
+        "weekdayNl": "vrijdag",
+        "weekdayZh": "星期五",
+        "opensAt": "09:00",
+        "closesAt": "19:00",
+        "closed": false,
+        "label": "09:00 - 19:00"
+      },
+      {
+        "date": "2026-12-12",
+        "weekday": "Saturday",
+        "weekdayNl": "zaterdag",
+        "weekdayZh": "星期六",
+        "opensAt": "09:00",
+        "closesAt": "19:00",
+        "closed": false,
+        "label": "09:00 - 19:00"
+      },
+      {
+        "date": "2026-12-13",
         "weekday": "Sunday",
         "weekdayNl": "zondag",
         "weekdayZh": "星期日",
