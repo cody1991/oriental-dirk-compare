@@ -31,6 +31,46 @@
       "nameZh": "小白菜"
     },
     {
+      "brand": "Dag Vers",
+      "name": "Qiuyue Pear",
+      "nameZh": "秋月梨"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Guava Rood",
+      "nameZh": "红心番石榴"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Lauki",
+      "nameZh": "葫芦瓜"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Longan",
+      "nameZh": "龙眼"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Japanse Yam Nagaimo",
+      "nameZh": "日本长芋"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Lychee (South Africa - Air)",
+      "nameZh": "南非空运荔枝"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Shiitake Mushroom",
+      "nameZh": "香菇"
+    },
+    {
+      "brand": "Dag Vers",
+      "name": "Shanghai Pak Choi",
+      "nameZh": "上海青"
+    },
+    {
       "brand": "Lee Kum Kee",
       "name": "Zoete Sojasaus voor Dim Sum & Rijst",
       "nameZh": "点心与米饭用甜酱油"
@@ -921,7 +961,8 @@
   },
   "packageByUrl": {
     "https://amazingoriental.com/product/surasang-rijstcake-gesneden-907g/": "907 g",
-    "https://amazingoriental.com/product/surasang-gesneden-rijstcake-650g/": "650 g"
+    "https://amazingoriental.com/product/surasang-gesneden-rijstcake-650g/": "650 g",
+    "https://amazingoriental.com/product/shiitake/": "200 g"
   },
   "prep": {
     "Lucky Duck 烤鸭（整只去头）": "现成可吃",
